@@ -1,0 +1,13 @@
+# Configuration pour le service ModbusApiService
+# À ajouter dans config/services.yaml
+
+services:
+    # Configuration par défaut pour les services de l'app
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    # Service API Modbus avec configuration
+    App\Service\ModbusApiService:
+        arguments:
+            $modbusApiUrl: '%env(resolve:MODBUS_API_URL)%'

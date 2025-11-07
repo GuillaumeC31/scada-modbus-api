@@ -1,0 +1,54 @@
+# 🚫 Fichiers et dossiers à ignorer
+
+## 🌐 Symfony (scada01/) - Submodule Git
+scada01/.git/
+scada01/var/
+scada01/vendor/
+scada01/.env.local
+scada01/.env.local.php
+scada01/.env.*.local
+scada01/public/bundles/
+scada01/composer.lock
+scada01/.phpunit.cache/
+
+## 🔌 Python API (scada-modbus-api/)
+scada-modbus-api/.venv/
+scada-modbus-api/__pycache__/
+scada-modbus-api/*.pyc
+scada-modbus-api/*.pyo
+scada-modbus-api/*.egg-info/
+scada-modbus-api/.pytest_cache/
+
+## 🗄️ Base de données et logs
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+## 🛠️ Outils de développement
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+## 🖥️ Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## 📦 Node.js (si utilisé)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+## 🐳 Docker (futur)
+.docker/
+docker-compose.override.yml
+
+## 🔒 Fichiers sensibles
+*.key
+*.pem
+*.crt
+.env
+.secrets

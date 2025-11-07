@@ -1,0 +1,8 @@
+# Variables d'environnement pour la supervision SCADA
+# À ajouter au fichier .env de Symfony
+
+###> SCADA Configuration ###
+MODBUS_API_URL=http://127.0.0.1:8889
+SCADA_REFRESH_INTERVAL=30
+SCADA_SCAN_TIMEOUT=120
+###< SCADA Configuration ###

@@ -1,0 +1,22 @@
+# Configuration pour config/services.yaml
+# Ajouter à votre fichier Symfony existant
+
+parameters:
+    modbus_api_url: 'http://localhost:8000'
+    
+    # Configuration SCADA
+    scada.waveshare_ips:
+        - '192.168.1.200'  # RS232/485/422 TO ETH (B)
+        - '192.168.1.201'  # 4CH-RS485 canal 1
+        - '192.168.1.202'  # 4CH-RS485 canal 2
+        - '192.168.1.203'  # 4CH-RS485 canal 3
+        - '192.168.1.204'  # 4CH-RS485 canal 4
+        - '192.168.1.205'  # Module 8 E/S
+    
+    scada.default_timeout: 1000
+    scada.default_port: 4196
+
+services:
+    App\Service\ModbusApiService:
+        arguments:
+            $modbusApiUrl: '%modbus_api_url%'
