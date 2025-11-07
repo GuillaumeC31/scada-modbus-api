@@ -1,0 +1,65 @@
+# 🔌 Modbus API - Fichiers à ignorer
+
+## 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+## 🌐 Environnements virtuels
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+## 🧪 Tests et cache
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+## 📝 Logs et données
+*.log
+*.out
+*.err
+*.pid
+
+## 🛠️ Outils de développement
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+## 🖥️ Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## 🔒 Configuration sensible
+.env
+.secrets
+config.local.py

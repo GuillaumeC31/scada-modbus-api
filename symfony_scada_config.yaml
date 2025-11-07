@@ -1,0 +1,6 @@
+# Configuration SCADA pour Symfony 7.3
+# Appareils Modbus détectés
+
+scada:
+  modbus_api_url: 'http://127.0.0.1:8889'
+  devices:
