@@ -35,13 +35,13 @@ Ce projet implémente une solution SCADA complète pour l'industrie 4.0, avec un
 
 ## 🧩 **Niveaux d'accès utilisateur**
 
-| Niveau | Rôle Symfony | Email de test | Mot de passe | Accès principal |
-|--------|--------------|---------------|--------------|-----------------|
-| **N0** | `PUBLIC_ACCESS` | - | - | Page de connexion |
-| **N1** | `ROLE_VIEWER` | `operator@example.com` | `Operator123!` | Supervision, Start/Stop |
-| **N2** | `ROLE_TECH` | `tech@example.com` | `Tech123!` | Configuration technique |
-| **N3** | `ROLE_ADMIN` | `admin@example.com` | `Admin123!` | Gestion complète |
-| **N4** | `ROLE_SUPER_ADMIN` | `super@example.com` | `Super123!` | Accès système complet |
+| Niveau | Rôle Symfony         | Email de test             | Mot de passe      | Accès principal           |
+|--------|----------------------|---------------------------|-------------------|---------------------------|
+| **N0** | `PUBLIC_ACCESS`      | ------------------------- | ----------------- | Page de connexion         |
+| **N1** | `ROLE_VIEWER`        | `operator@example.com`    | `Operator123!`    | Supervision, Start/Stop   |
+| **N2** | `ROLE_TECH`          | `tech@example.com`        | `Tech123!`        | Configuration technique   |
+| **N3** | `ROLE_ADMIN`         | `admin@example.com`       | `Admin123!`       | Gestion complète          |
+| **N4** | `ROLE_SUPER_ADMIN`   | `super@example.com`       | `Super123!`       | Accès système complet     |
 
 ## 🚀 **Démarrage rapide**
 
